@@ -81,7 +81,7 @@ print(r.text)
 # 爬取知乎热榜
  
 import requests
-# 一个解释html的模块 http://www.jsphp.net/python/show-24-214-1.html
+# 一个解释html的模块 http://www.jsphp.net/python/show-24-214-1.html  pip install beautifulsoup4
 from bs4 import BeautifulSoup
  
 headers = {
